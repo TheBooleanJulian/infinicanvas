@@ -9,3 +9,5 @@ frontend/dist/
 .claude/
 worker/node_modules/
 .wrangler/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
