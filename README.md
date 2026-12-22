@@ -49,7 +49,9 @@ InfiniCanvas is a real-time collaborative drawing app built around a single, sha
 
 ## Screenshots
 
-_Screenshots coming soon._
+Running locally without the backend, so it shows as offline.
+
+![Canvas with the drawing tools, colour palette and a simple drawing](docs/screenshots/canvas.png)
 
 ## Quick Start
 
